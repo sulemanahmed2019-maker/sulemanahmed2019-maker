@@ -9,7 +9,7 @@ I've spent 2 years testing web, Android, iOS and e-commerce applications, for in
 | Project | What it shows |
 |---|---|
 | [**sprinty-playwright**](https://github.com/sulemanahmed2019-maker/sprinty-playwright) | An end-to-end Playwright suite for a Jira-style project management app. It covers signup → onboarding → project → ticket → assign → comment → done, built with the Page Object Model, role-based locators, unique test data on each run, and GitHub Actions CI. |
-| [**Portfolio**](https://github.com/sulemanahmed2019-maker/Portfolio) | My portfolio site in plain HTML, CSS and JS. It has a content admin dashboard covered by Playwright E2E tests in CI, and a hidden bug on every page for visitors to find. |
+| [**Portfolio**](https://github.com/sulemanahmed2019-maker/Portfolio) · [live site](https://suleman-qa-portfolio.vercel.app) | My portfolio site in plain HTML, CSS and JS. It has a content admin dashboard covered by Playwright E2E tests in CI, and a hidden bug on every page for visitors to find. |
 
 ## 🧰 Toolbox
 
@@ -20,6 +20,6 @@ I've spent 2 years testing web, Android, iOS and e-commerce applications, for in
 
 ## 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/suleman-ahmedcheema/) · [Download CV](https://github.com/sulemanahmed2019-maker/Portfolio/blob/main/Suleman_Ahmed_Cheema_CV.pdf)
+[Portfolio](https://suleman-qa-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/suleman-ahmedcheema/) · [Download CV](https://suleman-qa-portfolio.vercel.app/Suleman_Ahmed_Cheema_CV.pdf)
 
 I'm open to QA roles and conversations.
