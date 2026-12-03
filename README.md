@@ -13,9 +13,9 @@ I've spent 2 years testing web, Android, iOS and e-commerce applications, for in
 
 ## 🧰 Toolbox
 
-**Testing:** functional · regression · smoke · sanity · integration · exploratory · UI · cross-browser · mobile (Android/iOS)
-**Automation:** Playwright · TypeScript · JavaScript · GitHub Actions
-**API & AI:** Postman · negative testing · payment workflows · RAG / LLM evaluation
+**Testing:** functional · regression · smoke · sanity · integration · exploratory · UI · cross-browser · mobile (Android/iOS)  
+**Automation:** Playwright · TypeScript · JavaScript · GitHub Actions  
+**API & AI:** Postman · negative testing · payment workflows · RAG / LLM evaluation  
 **Process & tools:** SDLC / STLC · test plans & test case design · Jira · Trello · ClickUp · Git · Agile / Scrum
 
 ## 📫 Get in touch
